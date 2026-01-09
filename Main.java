@@ -18,10 +18,11 @@ public class Main {
             switch (cmd) {
                 case "1":
                     System.out.print("\nIevadiet pievienojamo summu: ");
-                    Account account = new Account(balance);
+                    Account deposit = new Deposit();
                     break;
                 case "2":
                     System.out.print("\nIevadiet izņemto summu: ");
+                    Account remove = new Remove();
                     break;
                 case "3":
                     System.out.print("Konta balanss: " + balance);
